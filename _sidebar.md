@@ -10,6 +10,9 @@
 * [Naming Rule](Naming_Rule)
 * [Code Review Rule](Code_Review_Rule)
 
+### DB Schema
+* [Schema](Schema)
+
 ### Daily Scrum
 <details>
 <summary>LOG</summary>
