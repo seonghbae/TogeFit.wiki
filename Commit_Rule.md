@@ -1,5 +1,3 @@
-# Commit Type
-
 * build : 시스템 또는 외부 dependency 에 영향을 미치는 변경 사항이 있을 경우 사용합니다. (npm, yarn 레벨)
 * chore : 기타 작업을 할 경우 사용합니다. ( 설정 변경 )
 * docs : 문서 (주석) 관련 작업을 할 때 사용합니다. ( README.md, .github, … )
