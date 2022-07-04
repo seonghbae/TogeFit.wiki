@@ -1,6 +1,6 @@
 ### 기획
 * [Figma](https://www.figma.com/file/d5a5IZkK1xqnN5Hf5G7a6C/Team-16?node-id=0%3A1)
-* [MVP & Diagram](https://app.tryeraser.com/workspace/gather:FLxIM5IRfRws8Equtable0)
+* [MVP & Diagram](MVP_Diagram)
 
 ### Team Rules
 * [Basic Rule](Basic_Rule)
