@@ -1,1 +1,1 @@
-![image](uploads/92b0a905ebbd450821d87d901e86a4f3/image.png)
+![diagram-export-2022._7._4._오후_3_15_52](uploads/aca0165b6dfcebdea617948c2933020d/diagram-export-2022._7._4._오후_3_15_52.png)
