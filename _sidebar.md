@@ -11,4 +11,9 @@
 * [Code Review Rule](Code_Review_Rule)
 
 ### Daily Scrum
+<details>
+<summary>LOG</summary>
+
+<!-- summary 아래 한칸 공백 두어야함 -->
 * [22-07-04](22-07-04)
+</details>
