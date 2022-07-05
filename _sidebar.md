@@ -13,6 +13,9 @@
 ### DB Schema
 * [Schema](Schema)
 
+### 명세서
+* [API document](https://documenter.getpostman.com/view/21769301/UzJHQHzJ)
+
 ### Daily Scrum
 <details>
 <summary>LOG</summary>
