@@ -1,3 +1,10 @@
+## How to Commit
+
+'[#issue_number]{[type](Commit_Rule)}: {commit 내용}'의 형태로 라인을 작성합니다.  
+commit 내용은 한글, 영어의 제한 없이 자유롭게 작성할 수 있습니다.
+
+## type
+
 * build : 시스템 또는 외부 dependency 에 영향을 미치는 변경 사항이 있을 경우 사용합니다. (npm, yarn 레벨)
 * chore : 기타 작업을 할 경우 사용합니다. ( 설정 변경 )
 * docs : 문서 (주석) 관련 작업을 할 때 사용합니다. ( README.md, .github, … )
