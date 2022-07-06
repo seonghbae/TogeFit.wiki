@@ -17,7 +17,13 @@
 
 3. 식단 글
 
-- 개인 식단: array({음식이름: 쌀, 무게: 100g}) 
+- 개인 식단: [][]
+- ex: 
+[ <br>
+&nbsp;&nbsp;[{foodName:"밥", quantity:100}, {foodName:"김치", quantity: 10}], <br>
+&nbsp;&nbsp;[{foodName:"새우깡", quantity:20}, {foodName:"감자", quantity: 30}]<br>
+]
+
 - 유저 : 아이디(string)
 
 4. 운동 목록
@@ -27,8 +33,17 @@
 5. 루틴
 
 - 루틴 이름: string
-- 루틴 데이터: array({운동명,횟수,세트,무게})
+- 루틴 : [루틴이름, 루틴 리스트]
 - 유저: 아이디(string)
+- ex: 
+{<br>
+&nbsp;userId: "fud123",<br>
+&nbsp;routines: [{routine_name: "하체운동루틴", <br>
+&nbsp;&nbsp;routine_list:[ <br>
+&nbsp;&nbsp;&nbsp;{name: "스쿼트", count: 3, set: 1, weight: 100}, <br>
+&nbsp;&nbsp;&nbsp;{name: "레그 익스텐션", count: 10, set: 4, weight: 30}] <br>
+&nbsp;&nbsp;]<br>
+}
 
 6. 게시글
 
