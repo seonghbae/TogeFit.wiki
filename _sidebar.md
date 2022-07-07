@@ -16,6 +16,8 @@
 ### 명세서
 * [API document](https://documenter.getpostman.com/view/21769301/UzJHQHzJ)
 
+### Why do we do this?
+
 ### Daily Scrum
 <details>
 <summary>LOG</summary>
