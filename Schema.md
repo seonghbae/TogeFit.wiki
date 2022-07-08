@@ -49,7 +49,7 @@
 - 유저 아이디(userId): String
 - 내용(contents): String
 - 이미지(post_image): Array[String(S3 이미지 URL)]
-- 글 공개(private): Boolean (default: false)
+- 글 공개(is_open): Boolean (default: true)
 - 태그(tag_list): [Obejct(tagname)]
 - 좋아요(like): Number (required: false)
 - 댓글(comments): [Object(작성자, 댓글 내용)] (required: false)
