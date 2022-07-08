@@ -1,41 +1,40 @@
 1. Food 
 
-- 이름: string
-- 탄수화물: int
-- 단백질: int
-- 지방: int
-- 무게: int
-- 칼로리: int
+- 이름(name): String
+- 탄수화물(carbohydrate): Number
+- 단백질(protein): Number
+- 지방(fat): Number
+- 무게(quantity): Number
+- 칼로리(calories): Number
 
 2. User
 
-- 이름: string
-- 닉네임: string
-- 아이디: string
-- 비밀번호: string
-- 이미지: string(S3 사용)
+- 이름(name): String
+- 닉네임(nickname): String
+- 아이디(userId): String
+- 비밀번호(password): String (해쉬화된 비밀번호)
+- 이미지(profile_image): String(S3 이미지 URL)
 
 3. 식단 글
 
-- 개인 식단: [][]
-- ex: 
+- 개인 식단(meals): [meal_list[Object(foodName, quantity)]]
+- 예시 <br>
 [ <br>
 &nbsp;&nbsp;[{foodName:"밥", quantity:100}, {foodName:"김치", quantity: 10}], <br>
 &nbsp;&nbsp;[{foodName:"새우깡", quantity:20}, {foodName:"감자", quantity: 30}]<br>
 ]
 
-- 유저 : 아이디(string)
+- 유저아이디(userId) : String
 
 4. 운동 목록
 
-- 이름: string
+- 운동 이름: String
 
 5. 루틴
 
-- 루틴 이름: string
-- 루틴 : [루틴이름, 루틴 리스트]
-- 유저: 아이디(string)
-- ex: 
+- 유저아이디(userId): String
+- 루틴(routines): [Object(루틴이름, 루틴 리스트)]
+- 예시 <br>
 {<br>
 &nbsp;userId: "fud123",<br>
 &nbsp;routines: [{routine_name: "하체운동루틴", <br>
@@ -47,10 +46,12 @@
 
 6. 게시글
 
-- 유저 아이디: string
-- 내용: string
-- 이미지: string(S3 사용)
-- 좋아요: int (required: false)
-- 댓글: string (required: false)
-- 식단: ObjectID
-- 루틴: ObjectID
+- 유저 아이디(userId): String
+- 내용(contents): String
+- 이미지(post_image): Array[String(S3 이미지 URL)]
+- 글 공개(private): Boolean (default: false)
+- 태그(tag_list): [Obejct(tagname)]
+- 좋아요(like): Number (required: false)
+- 댓글(comments): [Object(작성자, 댓글 내용)] (required: false)
+- 식단(meal): ObjectID
+- 루틴(routine): ObjectID
