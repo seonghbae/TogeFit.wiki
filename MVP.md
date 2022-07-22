@@ -36,8 +36,9 @@
 ### 식단 관리 기능
 
 * 그날의 식단을 추가, 수정, 삭제할 수 있다. (별도의 페이지)
+* 그리고 식단에는 여러 개의 식사를 추가할 수 있다.
     * 섭취한 음식에 대한 칼로리 파이 차트
-        * rechart 프레임워크 : [https://recharts.org/en-US/](https://recharts.org/en-US/)
+        * rechart 라이브러리 : [https://recharts.org/en-US/](https://recharts.org/en-US/)
     * 탄단지 영양소 비율 시각화
     * 음식 검색 기능
 
