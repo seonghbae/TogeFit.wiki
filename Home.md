@@ -1,5 +1,5 @@
 ## Welcome to Team 16😊  
-![image](uploads/fc3118d3e1846f3ed215d9aac68730eb/image.png)
+![image](https://user-images.githubusercontent.com/59535609/181822971-b5258ba8-9890-47d3-a177-d789d8adabe2.png)
 
 ## 좌우명
 동작하지 않는 훌륭한 설계의 코드보다는 그래도 작동하는 미흡한 설계의 코드가 낫다.  
